@@ -826,6 +826,19 @@
     "latestTested": "2026-08-05"
   },
   {
+    "key": "PPSA10067",
+    "title": "Prince of Persia: The Lost Crown",
+    "titleId": "PPSA10067",
+    "overall": "in-game",
+    "os": {
+      "windows": "in-game"
+    },
+    "reportCounts": {
+      "windows": 1
+    },
+    "latestTested": "2026-08-09"
+  },
+  {
     "key": "PPSA04334",
     "title": "PROJECT ZERO: MAIDEN OF BLACK WATER",
     "titleId": "PPSA04334",
@@ -1092,6 +1105,33 @@
     "latestTested": "2026-07-20"
   },
   {
+    "key": "PPSA25872",
+    "title": "Terminator 2D: NO FATE",
+    "titleId": "PPSA25872",
+    "overall": "in-game",
+    "os": {
+      "windows": "in-game"
+    },
+    "reportCounts": {
+      "windows": 1
+    },
+    "latestTested": "2026-08-09"
+  },
+  {
+    "key": "PPSA02474",
+    "title": "Terminator: Resistance Enhanced",
+    "titleId": "PPSA02474",
+    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202102/0814/yqnBj8fLElHHcKE91DfXVkx9.jpg",
+    "overall": "logo",
+    "os": {
+      "windows": "logo"
+    },
+    "reportCounts": {
+      "windows": 1
+    },
+    "latestTested": "2026-08-09"
+  },
+  {
     "key": "PPSA03351",
     "title": "The Callisto Protocol",
     "titleId": "PPSA03351",
@@ -1118,6 +1158,20 @@
       "windows": 1
     },
     "latestTested": "2026-08-06"
+  },
+  {
+    "key": "PPSA04649",
+    "title": "THE HOUSE OF THE DEAD: Remake",
+    "titleId": "PPSA04649",
+    "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0509/OmN3ugJEWYModuSFPx4KDxx7.jpg",
+    "overall": "main-menu",
+    "os": {
+      "windows": "main-menu"
+    },
+    "reportCounts": {
+      "windows": 1
+    },
+    "latestTested": "2026-08-09"
   },
   {
     "key": "PPSA24381",
